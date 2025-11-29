@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMI Calculator – Car, Home & Personal Loan EMI (2025)</title>
+    <meta name="description" content="Calculate EMI instantly for car, home and personal loans. Enter your loan amount, interest rate and tenure to get your EMI, total interest and total payable in seconds. Fast, simple and accurate." />
+    <meta name="keywords" content="EMI Calculator, Car Loan EMI, Home Loan EMI, Personal Loan EMI, Loan Interest Calculator, Financial Tool" />
+    <meta property="og:title" content="EMI Calculator – Car, Home & Personal Loan EMI (2025)" />
+<meta property="og:description" content="Calculate EMI instantly for car, home and personal loans. Fast, accurate and mobile-friendly EMI calculator." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://yourwebsite.com/" />
+<meta property="og:image" content="https://yourwebsite.com/logo.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Smart EMI Calculator",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+          "@type": "Question",
+          "name": "What is an EMI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EMI (Equated Monthly Installment) is a fixed payment amount made by a borrower to a lender at a specified date each calendar month. It includes both interest and principal repayment."
+          }
+        }, {
+          "@type": "Question",
+          "name": "How is EMI calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EMI is calculated using the formula: EMI = [P x R x (1+R)^N]/[(1+R)^N-1], where P is Principal, R is monthly interest rate, and N is tenure in months."
+          }
+        }, {
+          "@type": "Question",
+          "name": "Does the loan tenure affect my EMI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A longer tenure reduces your monthly EMI but increases the total interest payable. A shorter tenure increases the EMI but reduces the total interest cost."
+          }
+        }, {
+          "@type": "Question",
+          "name": "What is the difference between fixed and floating interest rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fixed interest rate remains constant throughout the loan tenure, providing stable EMIs. A floating interest rate fluctuates with market trends, which can increase or decrease your EMI over time."
+          }
+        }, {
+           "@type": "Question",
+           "name": "Can I prepay my loan to reduce EMI?",
+           "acceptedAnswer": {
+             "@type": "Answer",
+             "text": "Yes, prepaying a part of your loan reduces the outstanding principal, which can either lower your monthly EMI or reduce your loan tenure, saving you interest."
+           }
+        }
+      ]
+    }
+    </script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              primary: '#4f46e5', // Professional Indigo
+              secondary: '#10b981', // Trustworthy Emerald
+              accent: '#f59e0b', // Highlight Amber
+              dark: '#1e293b', // Slate for text
+            },
+            boxShadow: {
+              '3d': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05), inset 0 -2px 4px rgba(0,0,0,0.1)',
+              '3d-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), inset 0 -2px 4px rgba(0,0,0,0.1)',
+              'inner-3d': 'inset 2px 2px 5px rgba(0,0,0,0.1), inset -2px -2px 5px rgba(255,255,255,0.8)',
+              'card': '0 20px 40px -10px rgba(0,0,0,0.05), inset 0 1px 0 rgba(255,255,255,0.6)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Clean Styles for Glassmorphism */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+
+      .preserve-3d {
+        transform-style: preserve-3d;
+      }
+      
+      /* Remove Spinner from Number Input */
+      input[type=number]::-webkit-inner-spin-button, 
+      input[type=number]::-webkit-outer-spin-button { 
+        -webkit-appearance: none; 
+        margin: 0; 
+      }
+      input[type=number] {
+        -moz-appearance: textfield;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#f8fafc] text-slate-800 font-sans antialiased overflow-x-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
